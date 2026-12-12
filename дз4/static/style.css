@@ -1,0 +1,31 @@
+body {
+    background-color: #f4c6c6;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+}
+
+nav { margin-bottom: 30px; }
+nav a { text-decoration: none; margin-left: 10px; }
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.photo { width: 200px; height: 200px; border-radius: 50%; }
+
+.progress-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.progress-table td,
+.progress-table th {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}

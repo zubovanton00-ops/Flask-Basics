@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Мой блог{% endblock %}
+
+{% block content %}
+    <h1>Мой блог: достижения и навыки</h1>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='image.jpg') }}" alt="Картинка" class="photo">
+        <p>Привет. Здесь я рассказываю, чему научился.</p>
+        <ul>
+            <li>Верстаю страницы на HTML и оформляю через CSS.</li>
+            <li>Сделал первый сайт на Flask.</li>
+            <li>Работаю с таблицами и циклами Jinja.</li>
+        </ul>
+    </div>
+
+    <h2>Прогресс по темам</h2>
+    <table class="progress-table">
+        <tr>
+            <th>HTML</th><th>CSS</th><th>Jinja</th><th>Python</th>
+            <th>Базы данных</th><th>JavaScript</th><th>Git</th><th>Форматирование</th>
+        </tr>
+        <tr>
+            <td>100%</td><td>80%</td><td>50%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+            <td>100%</td><td>100%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+            <td>Отлично</td><td>Хорошо</td><td>Изучаю</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+    </table>
+{% endblock %}
